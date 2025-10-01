@@ -1,5 +1,2 @@
 import BirthdayVault from "@/BirthdayVault";
-
-export default function Page() {
-  return <BirthdayVault />;
-}
+export default function Page() { return <BirthdayVault />; }

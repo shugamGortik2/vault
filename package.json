@@ -2,12 +2,13 @@
   "name": "vault-hero",
   "version": "0.1.0",
   "private": true,
-  "scripts": {
+   "scripts": {
     "dev": "next dev --turbopack",
-    "build": "next build",            
+    "build": "next build",
     "start": "next start",
     "lint": "eslint"
   },
+  "engines": { "node": ">=18" },
   "dependencies": {
     "@radix-ui/react-slot": "^1.2.3",
     "class-variance-authority": "^0.7.1",
