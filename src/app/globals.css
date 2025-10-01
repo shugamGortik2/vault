@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+/* 3D utilities */
+@utility preserve-3d {
+  transform-style: preserve-3d;
+}
+@utility rotate-y-0 {
+  transform: rotateY(0deg);
+}
+@utility rotate-y-70 {
+  transform: rotateY(-70deg);
+}
